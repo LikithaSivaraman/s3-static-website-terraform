@@ -1,8 +1,8 @@
 # Simple Static Website hosting using terraform.
 
 # Flow of Request
-
-# User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (if cache is available)--> request is served
+```text
+User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (if cache is available)--> request is served
 
 ## Technologies Used:
 
