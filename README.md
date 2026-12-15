@@ -2,7 +2,7 @@
 
 # Flow of Request
 
-# User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (cache is available)--> request is served
+# User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (if cache is available)--> request is served
 
 ## Technologies Used:
 
