@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oops! Page Not Found</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #141e30, #243b55, #6a3093);
+            color: white;
+            text-align: center;
+        }
+
+        .error-container {
+            padding: 45px;
+            max-width: 600px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .emoji {
+            font-size: 75px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 110px;
+            font-weight: 900;
+            background: linear-gradient(90deg, #ffcc70, #ff8177, #cf556c);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            animation: bounce 2s infinite;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+            color: #ffcc70;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #e0e0e0;
+            margin-bottom: 25px;
+        }
+
+        .home-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 5px 20px rgba(255, 81, 47, 0.5);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #bbb;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        @media(max-width: 480px) {
+            h1 {
+                font-size: 75px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
+            .error-container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="error-container">
+
+        <div class="emoji">🚀</div>
+
+        <h1>404</h1>
+
+        <h2>Oops! Page Not Found</h2>
+
+        <p>
+            Looks like you've taken a wrong turn!
+            The page you're searching for doesn't exist
+            or may have been moved.
+        </p>
+
+        <a href="/" class="home-btn">🏠 Back to Home</a>
+
+        <div class="footer">
+            © 2026 Error Page | Don't worry, everything is under control!
+        </div>
+
+    </div>
+
+</body>
+</html>
