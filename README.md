@@ -9,11 +9,15 @@
 4) AWS S3 Service
 
 # Project Structure
-
-|- main.tf
-|- bucket-creation.tf
-|- route53.tf
-|- provider.tf
-|- certificate.tf
-|- variables.tf
-|- output.tf
+```text
+.
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── provider.tf
+├── terraform.tfvars
+├── index.html
+├── error.html
+├── diagrams
+│   │   └── architecture.png
+└── README.md
