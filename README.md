@@ -12,6 +12,8 @@
 ```text
 .
 ├── main.tf
+|── route53.tf
+|── certificate.tf
 ├── variables.tf
 ├── outputs.tf
 ├── provider.tf
