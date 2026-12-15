@@ -4,6 +4,9 @@
 ```
 User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (if cache is available)--> request is served 
 ``` 
+```
+User --> (foodhublocal.mooo.com) --> Route53 --> Cloudfront --> Edge location (if cache not available)--> Cloudfront retrieve data from S3 --> request is served 
+``` 
 
 ## Technologies Used:
 
