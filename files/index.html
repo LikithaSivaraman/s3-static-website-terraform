@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie's Paradise</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #764ba2;
+            font-weight: bold;
+            margin: 0 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .container h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .food-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .food-image {
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 85px;
+        }
+
+        .card h3 {
+            color: #dd2476;
+            margin: 15px;
+        }
+
+        .card p {
+            padding: 0 15px;
+            color: #666;
+        }
+
+        .price {
+            color: #ff512f;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        button {
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍕 Foodie's Paradise</h1>
+        <p>Fresh Food | Great Taste | Happy Moments| Happy Time</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Discover Delicious Food!</h2>
+        <p>Good food brings people together. Explore our special menu.</p>
+    </section>
+
+    <div class="container">
+        <h2>Our Special Menu</h2>
+
+        <div class="food-items">
+
+            <div class="card">
+                <div class="food-image" style="background:#ffe0b2;">🍕</div>
+                <h3>Cheese Pizza</h3>
+                <p>Delicious cheesy pizza with fresh toppings.</p>
+                <div class="price">₹249</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food-image" style="background:#ffcdd2;">🍔</div>
+                <h3>Classic Burger</h3>
+                <p>Juicy burger with crispy lettuce and cheese.</p>
+                <div class="price">₹149</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food-image" style="background:#c8e6c9;">🍝</div>
+                <h3>Italian Pasta</h3>
+                <p>Creamy pasta cooked with delicious veggies</p>
+                <div class="price">₹199</div>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food-image" style="background:#bbdefb;">🥗</div>
+                <h3>Fresh Salad</h3>
+                <p>Healthy and refreshing garden vegetables.</p>
+                <div class="price">₹129</div>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Foodie's Paradise | Made with ❤️</p>
+    </footer>
+
+</body>
+</html>
